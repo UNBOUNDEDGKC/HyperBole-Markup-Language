@@ -5,7 +5,7 @@ HTML but weird.
 ## Quick Start Guide
 
 ### 1. Install the VS Code Extension
-* Search for **`HyperBole_Markup_Language Interpreter`** in the Extensions sidebar (`Cmd/Ctrl + Shift + X`) and install it.
+* Search for **`HBML - HyperBole Markup Language`** in the Extensions sidebar (`Cmd/Ctrl + Shift + X`) and install it.
 * *(Optional)* Apply the **`HBML File Icons`** theme via the Command Palette (`Cmd/Ctrl + Shift + P`).
 
 ### 2. Configure Live Server
